@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sobre Nós | Reparar Fogões</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      color: #333;
+      background-color: #fff;
+    }
+    header {
+      background-color: #6972e9;
+      height: 100px;
+      text-align: center;
+      overflow: hidden;
+    }
+    header div {
+      display: inline-block;
+      transform: scale(1.5);
+      transform-origin: center;
+    }
+    header img {
+      height: 120px;
+      user-select: none;
+      pointer-events: none;
+    }
+    nav {
+      background-color: #fcbf49;
+      padding: 10px;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #d62828;
+    }
+    nav a.active {
+      text-decoration: underline;
+      color: #d62828;
+    }
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+      line-height: 1.6;
+    }
+    main h2 {
+      margin-bottom: 30px;
+      color: #d62828;
+      font-size: 2rem;
+    }
+    main div {
+      margin-bottom: 15px;
+      text-align: justify;
+      font-size: 1.1rem;
+    }
+    #nossa-historia h3,
+    #diferenciais h3 {
+      color: #d62828;
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      margin-top: 40px;
+    }
+    ul.diferenciais {
+      list-style: none;
+      padding-left: 0;
+      font-size: 1.1rem;
+      color: #333;
+      text-align: left;
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+    }
+    ul.diferenciais li {
+      position: relative;
+      padding-left: 30px;
+      margin-bottom: 12px;
+    }
+    ul.diferenciais li::before {
+      content: "✔️";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 1.2rem;
+      line-height: 1;
+      color: #d62828;
+    }
+    section#missao-visao-valores {
+      margin-top: 40px;
+      text-align: left;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    section#missao-visao-valores h3 {
+      color: #d62828;
+      margin-bottom: 15px;
+      margin-top: 30px;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    section#missao-visao-valores h3::before {
+      content: "🔹";
+      font-size: 1.3rem;
+    }
+    section#missao-visao-valores div {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+    .team-photo {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+      max-width: 740px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .team-photo img {
+      border-radius: 8px;
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+      user-select: none;
+    }
+    .team-photo img:hover {
+      transform: scale(1.05);
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #d62828;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 40px;
+      user-select: none;
+      transition: background-color 0.3s ease;
+    }
+    .cta-button:hover {
+      background-color: #b02121;
+    }
+    footer {
+      background-color: #003049;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 0.9rem;
+      position: relative;
+    }
+    #topo-btn {
+      position: fixed;
+      bottom: 70px;
+      right: 20px;
+      background-color: #d62828;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      user-select: none;
+      display: none;
+      transition: opacity 0.3s ease;
+      z-index: 1500;
+    }
+    @media (max-width: 600px) {
+      header img {
+        height: 80px;
+      }
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+      main {
+        margin: 20px auto;
+        padding: 10px;
+        max-width: 90%;
+      }
+      .team-photo {
+        flex-direction: column;
+        align-items: center;
+      }
+      .team-photo img {
+        width: 90vw;
+        height: auto;
+      }
+      #topo-btn {
+        bottom: 80px;
+        right: 10px;
+        padding: 8px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <img src="imagens/logo.png" alt="Logo Reparar Fogões" />
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">Início</a>
+  <a href="servicos.html">Serviços</a>
+  <a href="contato.html">Contato</a>
+  <a href="sobre.html" class="active">Sobre Nós</a>
+</nav>
+
+<main id="topo">
+  <h2>Sobre Nós</h2>
+
+  <div>
+    A Reparar Fogões é uma empresa especializada em manutenção e conserto de fogões domésticos na cidade de Bom Despacho.  
+    Com mais de 10 anos de experiência, nosso compromisso é oferecer serviços de qualidade, segurança e agilidade para nossos clientes.
+  </div>
+
+  <div>
+    Nossa equipe é formada por técnicos qualificados que trabalham com equipamentos modernos para garantir o melhor atendimento e resultado.
+  </div>
+
+  <section id="nossa-historia">
+    <h3>Nossa História</h3>
+    <div>
+      Fundada em 2013, a Reparar Fogões nasceu do sonho de oferecer um serviço confiável e rápido para a comunidade de Bom Despacho.  
+      Desde então, já atendemos milhares de clientes com dedicação e profissionalismo.
+    </div>
+  </section>
+
+  <section id="diferenciais">
+    <h3>Diferenciais</h3>
+    <ul class="diferenciais">
+      <li>Atendimento 24 horas para emergências.</li>
+      <li>Garantia de 90 dias em todos os serviços.</li>
+      <li>Uso de peças originais e certificadas.</li>
+      <li>Técnicos treinados e certificados.</li>
+    </ul>
+  </section>
+
+  <section id="missao-visao-valores">
+    <h3>Missão</h3>
+    <div>Oferecer serviços de manutenção e reparo de fogões com excelência, segurança e rapidez, garantindo a satisfação e confiança de nossos clientes.</div>
+
+    <h3>Visão</h3>
+    <div>Ser reconhecida como a principal empresa de conserto de fogões da região, destacando-se pela qualidade e pelo atendimento diferenciado.</div>
+
+    <h3>Valores</h3>
+    <div>Compromisso, ética, respeito ao cliente, transparência, inovação e trabalho em equipe.</div>
+  </section>
+
+  <section class="team-photo" aria-label="Fotos da equipe Reparar Fogões">
+    <img src="imagens/image.png" alt="Técnico 1" />
+    <img src="imagens/image2.jpg" alt="Técnico 2" />
+    <img src="imagens/image3.jpg" alt="Técnico 3" />
+  </section>
+
+  <a href="contato.html" class="cta-button" role="button" aria-label="Solicitar um orçamento">
+    Solicite um Orçamento
+  </a>
+</main>
+
+<footer>
+  © 2025 Reparar Fogões. Todos os direitos reservados.
+</footer>
+
+<button id="topo-btn" aria-label="Voltar ao topo" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+  ↑ Topo
+</button>
+
+<script>
+  const topoBtn = document.getElementById('topo-btn');
+  topoBtn.style.display = 'none';
+  window.addEventListener('scroll', () => {
+    topoBtn.style.display = window.scrollY > 200 ? 'block' : 'none';
+  });
+</script>
+
+</body>
+</html>
